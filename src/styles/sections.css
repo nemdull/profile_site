@@ -481,6 +481,54 @@
   background: var(--color-moon);
 }
 
+/* 音具箱の札：エフェクターが 3 台、ケーブルでつながっている */
+.pedals {
+  align-self: flex-start;
+  display: flex;
+  gap: 0.9rem;
+}
+
+.pedals i {
+  position: relative;
+  width: 2.4rem;
+  height: 3.3rem;
+  border-radius: 0.45rem;
+  background: var(--color-lemon);
+  box-shadow: 3px 4px 0 rgb(0 0 0 / 0.35);
+}
+
+.pedals i:nth-child(2) {
+  background: var(--color-lavender);
+}
+
+.pedals i:nth-child(3) {
+  background: var(--color-moon);
+}
+
+/* つまみと、踏むスイッチ */
+.pedals i::before,
+.pedals i::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  border-radius: 50%;
+  translate: -50% 0;
+}
+
+.pedals i::before {
+  top: 0.5rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  background: var(--color-navy);
+}
+
+.pedals i::after {
+  bottom: 0.45rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 2px solid var(--color-navy);
+}
+
 /* sf-meter のメーター */
 .gauge {
   display: grid;

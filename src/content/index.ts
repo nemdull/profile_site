@@ -18,7 +18,7 @@ export type Job = {
   tech: string[]
 }
 
-export type WorkId = 'sf-meter' | 'slack-bot' | 'sakujiru' | 'book' | 'app' | 'site'
+export type WorkId = 'sf-meter' | 'ongubako' | 'slack-bot' | 'sakujiru' | 'book' | 'app' | 'site'
 
 export type Work = {
   id: string
