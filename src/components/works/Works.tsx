@@ -69,6 +69,15 @@ export function Works() {
           <Gauge />
         </Card>
 
+        <Card tone="navy">
+          <div className="pedals" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+          </div>
+          <WorkText item={work('ongubako')} />
+        </Card>
+
         <Card tone="lemon">
           <div className="bubble" aria-hidden="true">
             <span className="bubble-who">匿名さん</span>
