@@ -86,7 +86,7 @@
         "evidence": [
           {
             "kind": "業務",
-            "label": "会員向け Web システムの保守・エンハンス（2026 年 4 月から）"
+            "label": "会員向け Web システムの保守・エンハンス"
           }
         ]
       },
@@ -163,13 +163,14 @@
     "title": "やってきた仕事",
     "items": [
       {
-        "period": "2026 年 4 月から",
+        "mark": "いま",
+        "period": "リーダーになってから",
         "now": true,
         "title": "プロジェクトリーダー、PM 補佐",
         "org": "金融系 SIer（マーケティング領域の DX 案件）",
         "summary": "会員向け Web システムの保守とエンハンスで、プロジェクトリーダーをしています。要件を整理して、見積を出して、お客さんと話して、パートナーさんの成果物をレビューするところまでが担当です。別の LP 開発の案件では、PM の補佐もしています。",
         "points": [
-          "入社 3 年目でプロジェクトリーダーになりました。いまはお客さんから直接、依頼をもらっています。",
+          "いまはお客さんから直接、依頼をもらっています。",
           "パートナーさんの見積・設計・実装は、出てきた段階でレビューして、あとで手戻りになりそうな所を先に見つけるようにしています。",
           "生成 AI にテストや設計書を手伝ってもらうとき用に、期待値を勝手に変えない、根拠を必ず書く、あいまいな言い回しは自動で引っかける、という決まりを作りました。",
           "AI に読ませる設計書を Markdown から HTML に変えたら、保守の担当者から「いまのより分かりやすい」と言ってもらえました。",
@@ -187,7 +188,8 @@
         ]
       },
       {
-        "period": "2024 年 4 月から 2026 年 3 月",
+        "mark": "まえ",
+        "period": "リーダーになるまえ",
         "now": false,
         "title": "ソフトウェアエンジニア",
         "org": "金融系 SIer",
@@ -510,60 +512,46 @@
   },
   "certifications": {
     "title": "資格",
-    "lead": "新しい順に並べています。仕事でどう役に立ったかは、記事に書きました。",
+    "lead": "仕事でどう役に立ったかは、記事に書きました。",
     "articleLabel": "資格が業務にどれくらい活きたか、の記事",
     "articleUrl": "https://qiita.com/nemdull/items/d42c71c8997a1dc07d12",
     "items": [
       {
-        "date": "2025.08",
         "mark": "AP",
         "name": "応用情報技術者試験",
         "tone": "sky"
       },
       {
-        "date": "2025.06",
         "mark": "SQL",
         "name": "ORACLE MASTER Silver SQL 2019",
         "tone": "sun"
       },
       {
-        "date": "2025.03",
         "mark": "AWS",
         "name": "AWS Certified Cloud Practitioner",
         "tone": "go"
       },
       {
-        "date": "2024.11",
-        "mark": "770",
-        "name": "TOEIC 770",
-        "tone": "ice"
-      },
-      {
-        "date": "2024.10",
         "mark": "銀",
         "name": "Oracle Certified Java Programmer, Silver SE 17",
         "tone": "sun"
       },
       {
-        "date": "2024.05",
         "mark": "銅",
         "name": "Oracle Certified Java Programmer, Bronze SE",
         "tone": "sun"
       },
       {
-        "date": "2022.07",
         "mark": "SG",
         "name": "情報セキュリティマネジメント試験",
         "tone": "sky"
       },
       {
-        "date": "2022.06",
         "mark": "FE",
         "name": "基本情報技術者試験",
         "tone": "sky"
       },
       {
-        "date": "2022.06",
         "mark": "IP",
         "name": "IT パスポート",
         "tone": "sky"
@@ -574,26 +562,21 @@
     "title": "コミュニティとインターン",
     "items": [
       {
-        "date": "2025 年 9 月から",
-        "name": "CA TECH LOUNGE",
-        "note": "Go を使ったバックエンド開発を学習中",
-        "url": "https://www.cyberagent.co.jp/careers/special/students/tech_lounge/"
+        "date": "いま",
+        "name": "社外のエンジニアコミュニティ",
+        "note": "Go を使ったバックエンド開発を学習中"
       },
       {
-        "date": "2022 年",
-        "name": "Benesse EdTech ハッカソン 2days"
+        "date": "学生のころ",
+        "name": "エンジニアのインターンシップ（2 社）"
       },
       {
-        "date": "2022 年",
-        "name": "Rakuten Product Manager Internship 3days"
+        "date": "学生のころ",
+        "name": "プロダクトマネージャーのインターンシップ（3days）"
       },
       {
-        "date": "2022 年",
-        "name": "マネーフォワード エンジニアインターンシップ"
-      },
-      {
-        "date": "2022 年",
-        "name": "IBM IT Specialist"
+        "date": "学生のころ",
+        "name": "EdTech のハッカソン（2days）"
       }
     ]
   },

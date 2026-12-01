@@ -1,10 +1,7 @@
 import { Room } from '@/components/ui/Room'
 import { profile } from '@/content'
 
-// "2026 年 4 月から" のような期間から、はじまりの年だけを取り出す（大きく見せる用）
-const startYear = (period: string) => period.match(/\d{4}/)?.[0] ?? ''
-
-/** 仕事の経歴。はじまりの年を大きく置いて、その横に中身を書く */
+/** 仕事の経歴。「いま」「まえ」を大きく置いて、その横に中身を書く（年は載せない） */
 export function Experience() {
   const { experience } = profile
 
@@ -12,10 +9,10 @@ export function Experience() {
     <Room id="experience" title={experience.title}>
       <ol className="jobs">
         {experience.items.map((job) => (
-          <li key={job.period} className="job">
+          <li key={job.title} className="job">
             <div className="job-when">
-              <p className="job-year" aria-hidden="true">
-                {startYear(job.period)}
+              <p className="job-mark" aria-hidden="true">
+                {job.mark}
               </p>
               <p className="job-period">
                 {job.period}

@@ -9,6 +9,8 @@ export type Evidence = { kind: string; label: string; url?: string }
 export type Claim = { claim: string; evidence: Evidence[] }
 
 export type Job = {
+  /** 大きく見せる 2 文字（「いま」「まえ」）。年は載せない */
+  mark: string
   period: string
   now: boolean
   title: string
@@ -33,7 +35,7 @@ export type Work = {
 export type MeterItem = { name: string; score: number }
 export type Article = { date: string; title: string; url: string; site: string }
 export type SkillGroup = { group: string; items: string[] }
-export type Patch = { date: string; mark: string; name: string; tone: string }
+export type Patch = { mark: string; name: string; tone: string }
 export type DatedItem = { date: string; name: string; note?: string; url?: string }
 
 export type Profile = {
