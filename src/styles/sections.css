@@ -208,7 +208,7 @@
     grid-template-columns: minmax(0, 21rem) minmax(0, 1fr);
   }
 
-  /* 年は、その仕事を読んでいるあいだ横に留まる */
+  /* 「いま」「まえ」は、その仕事を読んでいるあいだ横に留まる */
   .job-when {
     position: sticky;
     top: 6.5rem;
@@ -216,7 +216,7 @@
   }
 }
 
-.job-year {
+.job-mark {
   color: var(--color-night);
   font-family: var(--font-display);
   font-size: clamp(4.5rem, 17vw, 9.5rem);
@@ -830,24 +830,11 @@
   line-height: 1;
 }
 
-.patch-date {
-  font-family: var(--font-hud);
-  font-size: 0.6875rem;
-  line-height: 1;
-}
-
 .patch-name {
   margin-top: 1.1rem;
   font-size: 0.9375rem;
   font-weight: 700;
   line-height: 1.45;
-}
-
-.patch-when {
-  color: var(--soft);
-  font-family: var(--font-hud);
-  font-size: 0.75rem;
-  line-height: 1.8;
 }
 
 /* ── コミュニティとインターン ── */
