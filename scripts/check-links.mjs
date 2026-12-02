@@ -14,7 +14,7 @@ import { appendFileSync, readFileSync } from 'node:fs'
 const profile = JSON.parse(readFileSync(new URL('../src/content/profile.json', import.meta.url), 'utf8'))
 
 // ログインしていないと中身を返さないサイト。機械からは「開けるか」を判断できないので、開きに行かない
-const BROWSER_ONLY = new Set(['x.com', 'instagram.com'])
+const BROWSER_ONLY = new Set(['x.com'])
 const TIMEOUT_MS = 60_000
 const PARALLEL = 4
 // 無料の置き場は、しばらく誰も来ないと眠っていて、起きるまで 503 を返すことがある。
