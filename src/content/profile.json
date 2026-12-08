@@ -512,6 +512,11 @@
     "articleUrl": "https://qiita.com/nemdull/items/d42c71c8997a1dc07d12",
     "items": [
       {
+        "mark": "CCDV",
+        "name": "Claude Certified Developer - Foundations",
+        "tone": "ice"
+      },
+      {
         "mark": "AP",
         "name": "応用情報技術者試験",
         "tone": "sky"
@@ -520,6 +525,11 @@
         "mark": "SQL",
         "name": "ORACLE MASTER Silver SQL 2019",
         "tone": "sun"
+      },
+      {
+        "mark": "SAA",
+        "name": "AWS Certified Solutions Architect - Associate",
+        "tone": "go"
       },
       {
         "mark": "AWS",
